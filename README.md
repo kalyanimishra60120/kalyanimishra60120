@@ -1,6 +1,11 @@
 <!-- Profile README for GitHub user: kalyanimishra60120 -->
-<h1 align="center">👋 Hey there, I'm <span style="color:#00BFFF;">Kalyani Mishra</span></h1>
-<h3 align="center">☁️ Cloud & DevOps learner & Enthusiast | AWS | Linux | Terraform | Python</h3>
+<h1 align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Hi+there+👋;I'm+Kalya;Cloud+%7C+AWS+%7C+Terraform+%7C+Linux+%7C+Python;Welcome+to+my+GitHub+Profile!+🚀" alt="Typing SVG" />
+  </a>
+</h1>
+
+<h3 align="center">☁️ Cloud & DevOps Enthusiast | AWS | Linux | Terraform | Python</h3>
 
 ---
 
