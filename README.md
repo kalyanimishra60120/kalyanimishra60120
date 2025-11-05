@@ -1,11 +1,11 @@
-<!-- Profile README for GitHub user: kalyanimishra60120 -->
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=1000&color=00BFFF&center=true&vCenter=true&width=550&lines=Hi+there+👋,+I'm+Kalyani+Mishra" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Hi+there+👋,+I'm+Kalyani+Mishra" alt="Typing SVG" />
   </a>
 </h1>
 
 <h3 align="center">☁️ Cloud & DevOps Enthusiast | AWS | Linux | Terraform | Python</h3>
+
 
 ---
 
